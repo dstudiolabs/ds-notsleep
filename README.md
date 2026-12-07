@@ -10,12 +10,12 @@ One button, and your MacBook keeps working with the lid closed: downloading, ren
 **Download for macOS:** [DS-NotSleep.dmg](https://github.com/dstudiolabs/ds-notsleep/releases/latest/download/DS-NotSleep.dmg) · **for Windows:** [DS-NotSleep-Setup.exe](https://github.com/dstudiolabs/ds-notsleep/releases/latest/download/DS-NotSleep-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-notsleep/releases)
 
 <p align="center">
-  <img src="docs/en-12-panel-on.png" width="54.7%" alt="DS NotSleep — menu bar panel (on)" title="DS NotSleep — menu bar panel (on)">
-  <img src="docs/en-11-panel-off.png" width="37.8%" alt="DS NotSleep — menu bar panel (off)" title="DS NotSleep — menu bar panel (off)">
+  <img src="docs/en-12-panel-on.png" width="46.5%" alt="DS NotSleep — menu bar panel (on)" title="DS NotSleep — menu bar panel (on)">
+  <img src="docs/en-11-panel-off.png" width="32.1%" alt="DS NotSleep — menu bar panel (off)" title="DS NotSleep — menu bar panel (off)">
 </p>
 <p align="center">
-  <img src="docs/en-05-settings-general.png" width="54.3%" alt="DS NotSleep — settings: general" title="DS NotSleep — settings: general">
-  <img src="docs/en-01-onboarding-welcome.png" width="41.7%" alt="DS NotSleep — first-run setup: welcome" title="DS NotSleep — first-run setup: welcome">
+  <img src="docs/en-05-settings-general.png" width="49.1%" alt="DS NotSleep — settings: general" title="DS NotSleep — settings: general">
+  <img src="docs/en-01-onboarding-welcome.png" width="37.6%" alt="DS NotSleep — first-run setup: welcome" title="DS NotSleep — first-run setup: welcome">
 </p>
 
 One button in the menu bar, and your MacBook won’t sleep even with the lid closed. Downloads finish, renders complete, servers stay online. And the screen turns off, so it doesn’t heat up or glow in your bag.
